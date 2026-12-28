@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siyad · vivo Brand Advisor, sports writer, app developer</title>
+<meta name="claude:search" content="A personal site told as full-screen story slides that advance on tap, like phone stories, followed by a scrolling profile page. It covers a vivo Brand Advisor's work, Malayalam football writing, tech reels, Android apps and Telegram sports communities, on dark graphite, blue and gradient backgrounds.">
+<meta name="description" content="Siyad: vivo Brand Advisor, Malayalam sports writer and Android app developer. 10+ apps with 60K+ downloads and 1M+ members on Telegram.">
+<meta name="theme-color" content="#111214">
+<link rel="canonical" href="https://siyadkm.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://siyadkm.github.io/">
+<meta property="og:title" content="Siyad · siy.ad">
+<meta property="og:description" content="vivo Brand Advisor · Sports writer · App developer">
+<meta property="og:image" content="https://siyadkm.github.io/img/siyad.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111214'/%3E%3Crect x='14' y='12' width='9' height='4' rx='2' fill='%23fff'/%3E%3Crect x='27' y='12' width='9' height='4' rx='2' fill='%23fff' fill-opacity='.4'/%3E%3Crect x='40' y='12' width='9' height='4' rx='2' fill='%23fff' fill-opacity='.4'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23fff'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI Variable Display","Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;--dur:6s}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html.locked,html.locked body{overflow:hidden;height:100%;overscroll-behavior:none}
+html.locked .pf{display:none}
+body{font-family:var(--sans);color:#fff;background:#0b0b0c;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;-webkit-user-drag:none}
+:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:10px}
+
+.hero{position:relative}
+.stage{-webkit-user-select:none;user-select:none;position:relative;height:100svh;width:100%;max-width:520px;margin:0 auto;overflow:hidden;touch-action:pan-y}
+.bars{position:absolute;top:calc(env(safe-area-inset-top) + 10px);left:12px;right:12px;display:flex;gap:4px;z-index:7}
+.bars button{flex:1;height:14px;display:flex;align-items:center}
+.bars button i{display:block;width:100%;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.bars button i::after{content:"";display:block;height:100%;width:0;background:#fff;border-radius:3px}
+.bars .done i::after{width:100%}
+.bars .run i::after{animation:fill var(--dur) linear forwards}
+.paused .bars .run i::after{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.who{position:absolute;top:calc(env(safe-area-inset-top) + 28px);left:14px;right:14px;display:flex;align-items:center;gap:10px;z-index:7;font-size:.86rem}
+.who img{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+.who b{font-weight:650}
+.who span{opacity:.7}
+.who .ctl{margin-left:auto;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:rgba(0,0,0,.25)}
+.who .ctl svg{width:16px;height:16px;fill:#fff}
+.light .bars button i{background:rgba(17,18,20,.18)}
+.light .bars button i::after{background:#111}
+.light .who{color:#111}
+.light .who img{box-shadow:0 0 0 2px #fff}
+.light .who .ctl{background:rgba(17,18,20,.1)}
+.light .who .ctl svg{fill:#111}
+
+.slide{position:absolute;inset:0;padding:calc(env(safe-area-inset-top) + 88px) 24px calc(env(safe-area-inset-bottom) + 28px);display:flex;flex-direction:column;
+  opacity:0;visibility:hidden;transform:scale(1.04);transition:opacity .45s ease,transform .6s cubic-bezier(.2,.9,.3,1),visibility .45s}
+.slide.on{opacity:1;visibility:visible;transform:none}
+.in{flex:1;display:flex;flex-direction:column;justify-content:safe center;min-height:0}
+.in>*{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .6s cubic-bezier(.2,.9,.3,1)}
+.slide.on .in>*{opacity:1;transform:none}
+.slide.on .in>:nth-child(2){transition-delay:.08s}.slide.on .in>:nth-child(3){transition-delay:.16s}.slide.on .in>:nth-child(4){transition-delay:.24s}.slide.on .in>:nth-child(5){transition-delay:.32s}.slide.on .in>:nth-child(6){transition-delay:.4s}
+.k{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;opacity:.75;margin-bottom:10px}
+.big{font-size:clamp(3.6rem,19vw,6rem);font-weight:800;letter-spacing:-.055em;line-height:.88}
+.h{font-size:clamp(1.9rem,8.5vw,2.6rem);font-weight:750;letter-spacing:-.035em;line-height:1.04}
+.p{font-size:1.02rem;line-height:1.5;opacity:.88;margin-top:14px;max-width:32ch}
+.link{align-self:center;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:999px;background:#fff;color:#111;font-weight:700;font-size:.92rem;box-shadow:0 12px 30px -12px rgba(0,0,0,.6)}
+.link svg{width:16px;height:16px}
+
+/* slide themes */
+/* intro: SIY.AD poster */
+.s1{--or:#ff6a3d;background:
+  radial-gradient(55% 30% at 80% 38%,rgba(255,106,61,.38),transparent 70%),
+  radial-gradient(90% 45% at 0% 105%,rgba(255,106,61,.14),transparent 70%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px),
+  linear-gradient(180deg,#141416,#0b0b0c)}
+.s1 .k{opacity:.6}
+.mast{position:relative;font-size:min(42vw,21svh,12.5rem);font-weight:850;letter-spacing:-.075em;line-height:.8;margin-top:4px}
+.mast>span{display:block;white-space:nowrap}
+.mast .l2{padding-left:.3em}
+.mast b{display:inline-block}
+.mast .dot{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--or);margin-right:.01em;box-shadow:0 0 30px rgba(255,106,61,.6)}
+.slide.on .mast b{animation:up .8s cubic-bezier(.2,1,.3,1) both}
+.slide.on .l1 b:nth-child(2){animation-delay:.06s}.slide.on .l1 b:nth-child(3){animation-delay:.12s}
+.slide.on .l2 b:nth-child(2){animation-delay:.3s}.slide.on .l2 b:nth-child(3){animation-delay:.36s}
+.slide.on .mast .dot{animation:pop .6s cubic-bezier(.2,1.6,.4,1) .22s both}
+@keyframes up{from{transform:translateY(45%);opacity:0}}
+@keyframes pop{from{transform:scale(0)}}
+.sticker{position:absolute;right:0;top:26%;width:min(40%,21svh);aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;
+  box-shadow:0 0 0 9px rgba(255,106,61,.22),0 26px 44px -18px #000;transform:rotate(8deg)}
+.slide.on .sticker{animation:stick .9s cubic-bezier(.2,1.4,.4,1) .45s both,float 5s ease-in-out 1.4s infinite}
+@keyframes stick{from{transform:rotate(-30deg) scale(.3);opacity:0}}
+@keyframes float{0%,100%{transform:rotate(8deg)}50%{transform:rotate(3deg) translateY(-8px)}}
+.sticker img{width:100%;height:100%;object-fit:cover}
+.type{margin-top:26px;font-size:1.55rem;font-weight:720;letter-spacing:-.025em;line-height:1.2;min-height:2.4em}
+.type span{color:var(--or)}
+.caret{display:inline-block;width:3px;height:1em;background:var(--or);vertical-align:-.12em;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tapnote{display:flex;align-items:center;justify-content:center;gap:8px;font-size:.82rem;opacity:.6;font-weight:600}
+.tapnote i{width:24px;height:24px;border-radius:50%;border:2px solid currentColor;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(150,150,150,.45)}100%{box-shadow:0 0 0 16px rgba(150,150,150,0)}}
+.s2{background:radial-gradient(80% 50% at 80% 10%,rgba(120,170,255,.55),transparent 60%),radial-gradient(70% 50% at 0% 100%,rgba(80,60,255,.45),transparent 60%),linear-gradient(170deg,#1a2fb0,#0a1240 70%)}
+.s3{background:radial-gradient(70% 40% at 50% 0%,rgba(215,255,58,.25),transparent 60%),repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 52px,transparent 52px 104px),linear-gradient(180deg,#0f3324,#06140d)}
+.s4{background:radial-gradient(80% 45% at 100% 0%,rgba(255,120,80,.35),transparent 60%),radial-gradient(80% 45% at 0% 100%,rgba(60,200,170,.3),transparent 60%),linear-gradient(170deg,#2c2d31,#111214)}
+.s5{background:radial-gradient(80% 45% at 50% 0%,rgba(255,214,0,.42),transparent 60%),linear-gradient(170deg,#3a2a00,#120c00 75%)}
+.s6{color:#111;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,rgba(0,0,0,.035) 1px 2px,transparent 2px 3px),linear-gradient(165deg,#ecebe7,#c9c6c0)}
+.s8{background:radial-gradient(80% 45% at 0% 0%,rgba(255,140,60,.5),transparent 60%),radial-gradient(80% 50% at 100% 100%,rgba(120,60,255,.55),transparent 60%),linear-gradient(160deg,#c1235f,#4a0f47 70%)}
+.reels{display:flex;justify-content:center;margin:18px 0 0}.s8 .stat-row{margin-top:16px}
+.reels span{width:min(33%,20svh);position:relative;transition:transform .6s cubic-bezier(.2,1.2,.4,1)}
+.reels span:nth-child(1){transform:rotate(-7deg) translate(14%,6%)}.reels span:nth-child(3){transform:rotate(7deg) translate(-14%,6%)}.reels span:nth-child(2){z-index:1}
+.reels img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:16px;box-shadow:0 18px 34px -14px rgba(0,0,0,.8),0 0 0 2px rgba(255,255,255,.7)}
+
+.stat-row{display:flex;gap:10px;margin-top:22px}
+.stat-row div{flex:1;padding:14px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14)}
+.stat-row b{display:block;font-size:1.5rem;letter-spacing:-.03em}
+.stat-row span{font-size:.75rem;opacity:.8}
+.icons{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 10px;margin-top:26px}
+.icons>div{display:flex;flex-direction:column;align-items:center;gap:6px}
+.icons img{width:100%;max-width:80px;aspect-ratio:1;height:auto;border-radius:23px;box-shadow:0 12px 24px -12px #000;transform:scale(.6);opacity:0;transition:transform .5s cubic-bezier(.2,1.4,.4,1),opacity .3s}
+.slide.on .icons img{transform:none;opacity:1}
+.icons>:nth-child(2) img{transition-delay:.05s}.icons>:nth-child(3) img{transition-delay:.1s}.icons>:nth-child(4) img{transition-delay:.15s}.icons>:nth-child(5) img{transition-delay:.2s}.icons>:nth-child(6) img{transition-delay:.25s}.icons>:nth-child(7) img{transition-delay:.3s}
+.icons span{font-size:.78rem;opacity:.85;text-align:center;line-height:1.2}
+.stack{display:flex;margin:4px 0 14px}
+.stack img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 3px #1c1500;margin-right:-10px}
+.big.fans{font-size:clamp(2.8rem,14vw,4.4rem)}
+.list{display:flex;flex-direction:column;gap:6px;margin-top:16px}
+.grp{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin:6px 2px 0}
+.list>div{display:flex;align-items:center;gap:11px;padding:7px 12px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.11)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.two>div{display:flex;align-items:center;gap:8px;min-width:0;padding:7px 9px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.11)}
+.list .two b{font-size:.82rem;line-height:1.15}
+.list img{width:32px;height:32px;border-radius:50%;flex:none}
+.list b{font-size:.88rem;display:flex;align-items:center;gap:4px}
+.list em{margin-left:auto;font-style:normal;font-weight:750;font-size:.9rem;font-variant-numeric:tabular-nums}
+.vb{width:15px;height:15px;flex:none}
+.tl{list-style:none;margin-top:22px;border-left:2px solid rgba(17,18,20,.2);padding-left:18px}
+.tl li{position:relative;padding-bottom:18px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-25px;top:4px;width:12px;height:12px;border-radius:50%;background:#111;box-shadow:0 0 0 4px #e3e1dc}
+.tl li:first-child::before{background:#e5484d}
+.tl small{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.tl b{display:block;font-size:1.05rem;margin:2px 0}
+.tl span{font-size:.86rem;opacity:.75}
+.foot{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;opacity:.5;text-align:center;text-transform:uppercase}
+.tap{position:absolute;top:80px;bottom:0;z-index:4}
+.tap.l{left:0;width:32%}.tap.r{right:0;width:68%}
+.side{display:none}
+@media (max-height:700px){
+  .type{margin-top:16px}
+  .stack{display:none}
+  .list>div{padding:5px 10px}
+  .icons{gap:10px 8px;margin-top:16px}
+}
+@media (min-width:700px){
+  .hero{min-height:100vh;display:grid;place-items:center;background:radial-gradient(120% 80% at 50% 0%,#3a3b3f,#0b0b0c)}
+  .stage{height:min(92vh,880px);width:auto;aspect-ratio:9/16;border-radius:28px;box-shadow:0 40px 100px -30px #000}
+  .side{display:grid;place-items:center;position:absolute;top:50%;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);transform:translateY(-50%);font-size:1.5rem;transition:background .2s}
+  .side:hover{background:rgba(255,255,255,.22)}
+  .side.prev{left:calc(50% - min(92vh,880px)*9/32 - 80px)}.side.next{right:calc(50% - min(92vh,880px)*9/32 - 80px)}
+}
+
+/* ---------- full profile page: big type ---------- */
+.pf{--or:#ff7d54;color:#fff;background:radial-gradient(340px 340px at 92% 130px,rgba(255,106,61,.4),transparent),#0c0c0d;padding:16px 0 0;overflow-x:clip}
+.pf-in{max-width:760px;margin:0 auto;padding:0 20px}
+.pn{position:relative}
+.pn h2{font-size:min(37vw,250px);font-weight:750;letter-spacing:-.07em;line-height:1.03;margin-left:-.04em}
+.pn h2 i{font-style:normal;color:#ff6a3d}
+.pn img{position:absolute;right:0;top:50%;width:min(34vw,210px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #fff;transform:translateY(-50%) rotate(8deg);box-shadow:0 16px 28px -10px #000}
+.do{margin-top:26px;border-bottom:1px solid #35363a}
+.do details{border-top:1px solid #35363a}
+.do summary{list-style:none;display:flex;align-items:center;gap:12px;padding:16px 0;cursor:pointer;font-size:min(7.4vw,2.1rem);font-weight:750;letter-spacing:-.035em;line-height:1.05}
+.do summary::-webkit-details-marker{display:none}
+.do summary em{margin-left:auto;font-style:normal;font-size:1rem;letter-spacing:-.01em;color:var(--or);white-space:nowrap}
+.do summary::after{content:"";flex:none;width:16px;height:16px;background:linear-gradient(#fff,#fff) 50%/16px 2px no-repeat,linear-gradient(#fff,#fff) 50%/2px 16px no-repeat;transition:transform .25s}
+.do summary:not(:has(em))::after{margin-left:auto}
+.do details[open] summary::after{transform:rotate(135deg)}
+.do p{font-size:1rem;line-height:1.5;color:#b9bdc4;max-width:52ch}
+.do .bd{padding:0 0 20px}
+.do .bd a{display:inline-block;padding:10px 0 0;font-weight:700;color:var(--or)}
+.pf section{margin-top:56px}
+.bh{font-size:min(8.4vw,2.6rem);font-weight:750;letter-spacing:-.04em;line-height:1.08;margin-bottom:20px;max-width:16ch}
+.bh i{font-style:normal;color:var(--or)}
+.rl{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;margin:0 -20px;padding:2px 20px 8px;scrollbar-width:none}
+.rl::-webkit-scrollbar{display:none}
+.rl>*{flex:none;scroll-snap-align:start}
+.app{width:92px;text-align:center}
+.app img{width:84px;height:84px;margin:0 auto 9px;border-radius:23px}
+.app b{display:block;font-size:.84rem;line-height:1.2}
+.app small{display:block;font-size:.78rem;color:#a9adb5;margin-top:3px}
+.reel{width:min(40vw,190px)}
+.reel .th{position:relative;display:block;border-radius:18px;overflow:hidden}
+.reel img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.reel .th i{position:absolute;left:8px;top:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.5);display:grid;place-items:center;font-style:normal;font-size:.62rem}
+.reel b{display:block;font-size:.86rem;line-height:1.3;margin-top:9px}
+.sub{font-size:.95rem;color:#a9adb5;margin:18px 0 8px}
+.cms{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:4px 14px}
+.cm{display:flex;align-items:center;gap:11px;min-height:58px}
+.cm img{width:42px;height:42px;border-radius:50%;flex:none}
+.cm b{font-size:.93rem;line-height:1.2}
+.cm .vb{display:inline-block;vertical-align:-3px;margin-left:4px}
+.xp{list-style:none}
+.xp li{padding:16px 0;border-top:1px solid #35363a}
+.xp small{font-size:.95rem;color:#a9adb5}
+.xp li:first-child small{color:var(--or)}
+.xp b{display:block;font-size:1.3rem;letter-spacing:-.025em;margin:3px 0}
+.xp span{display:block;font-size:.95rem;line-height:1.45;color:#b9bdc4}
+.post{display:block;padding:16px 0;border-top:1px solid #35363a}
+.post .th{display:block;position:relative;border-radius:18px;overflow:hidden;margin-bottom:10px}
+.post .th img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.post .th i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:2rem}
+.post small{color:#a9adb5}.post b{display:block;font-size:1.1rem;margin-top:2px}
+.hi{display:grid;gap:10px}
+.hi a{display:flex;justify-content:space-between;align-items:center;height:62px;padding:0 24px;border-radius:31px;background:#26282c;font-weight:700;font-size:1.05rem}
+.hi a:first-child{background:#ff6a3d;color:#1c0a03}
+.pf-foot{margin:52px auto 0;max-width:760px;padding:22px 20px calc(env(safe-area-inset-bottom) + 26px);display:flex;justify-content:space-between;align-items:center;font-size:.92rem;color:#a9adb5}
+.pf-foot button{color:#fff;font-weight:700;min-height:44px}
+/* ---------- graphite theme: Career slide (overrides the light colours above) ---------- */
+.s6{color:#fff;background:
+  radial-gradient(90% 38% at 85% 0%,rgba(255,255,255,.16),transparent 70%),
+  radial-gradient(70% 30% at 0% 100%,rgba(255,106,61,.2),transparent 70%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px),
+  linear-gradient(165deg,#2a2d33,#111215 60%,#0b0c0e)}
+.s6 .k{font-family:var(--sans);font-size:.94rem;font-weight:500;letter-spacing:0;text-transform:none;opacity:1;color:#a3a7ae}
+.tl{border-left-color:#474b53;margin-left:6px;padding-left:22px}
+.tl li{padding-bottom:22px}
+.tl li::before{left:-30px;top:3px;width:14px;height:14px;background:#d5d8dd;box-shadow:0 0 0 5px #1b1d21}
+.tl li:first-child::before{background:#ff6a3d;box-shadow:0 0 0 5px #1b1d21,0 0 22px 6px rgba(255,106,61,.55)}
+.tl small{font-family:var(--sans);font-size:.85rem;font-weight:500;letter-spacing:0;text-transform:none;opacity:1;color:#a3a7ae}
+.tl li:first-child small{color:#ff7d54}
+.tl span{font-size:.9rem;opacity:1;color:#b4b8bf}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:0s!important}}
+</style>
+<noscript><style>
+.stage,.side{display:none}html.locked,html.locked body{overflow:visible;height:auto}html.locked .pf{display:block}
+</style></noscript>
+</head>
+<body>
+<div class="hero" id="top">
+<main class="stage" id="stage" aria-roledescription="stories" aria-label="Siyad">
+  <nav class="bars" id="bars" aria-label="Chapters"></nav>
+  <div class="who"><img src="img/siyad.webp" width="34" height="34" alt=""><b>siyad</b><span id="ttl" aria-live="polite">· Hello</span>
+    <button class="ctl" id="pp" aria-label="Pause"><svg viewBox="0 0 16 16" id="ppi"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg></button></div>
+  <div class="tap l" id="tl" aria-hidden="true"></div><div class="tap r" id="tr" aria-hidden="true"></div>
+
+  <section class="slide s1" data-t="Hello" data-dur="9" aria-label="Hello">
+    <div class="in">
+      <p class="k">Hello, I&#39;m</p>
+      <h1 class="mast" aria-label="Siyad · siy.ad">
+        <span class="l1" aria-hidden="true"><b>S</b><b>I</b><b>Y</b></span>
+        <span class="l2" aria-hidden="true"><i class="dot"></i><b>A</b><b>D</b></span>
+        <span class="sticker"><img src="img/siyad.webp" width="190" height="190" alt=""></span>
+      </h1>
+      <p class="type">Siyad, a<br><span id="typed">vivo Brand Advisor</span><i class="caret"></i></p>
+    </div>
+    <p class="tapnote"><i></i>Tap to continue</p>
+  </section>
+
+  <section class="slide s2" data-t="vivo" aria-label="vivo Brand Advisor">
+    <div class="in">
+      <p class="k">Now · vivo Brand Advisor (VBA)</p>
+      <p class="big">3+</p>
+      <p class="h">years with vivo, at myG.</p>
+      <p class="p">I demo the latest phones, explain the camera and features in plain words, and help people find the one that fits them.</p>
+    </div>
+  </section>
+
+  <section class="slide s4" data-t="Apps" aria-label="Apps">
+    <div class="in">
+      <p class="k">App developer · since 2022</p>
+      <p class="h">10+ apps.<br>60K+ downloads.</p>
+      <div class="icons" id="icons"></div>
+    </div>
+    <p class="link">On Google Play</p>
+  </section>
+
+  <section class="slide s8" data-t="Reels" aria-label="Video creator">
+    <div class="in">
+      <p class="k">Video creator · @siy.ad</p>
+      <p class="h">Phones, tech tips and AI hacks, in Malayalam reels.</p>
+      <div class="reels" id="reelFan"></div>
+      <div class="stat-row"><div><b>3,300+</b><span>followers on Instagram</span></div><div><b>130+</b><span>posts</span></div></div>
+    </div>
+    <p class="link">Instagram @siy.ad</p>
+  </section>
+
+  <section class="slide s3" data-t="Writing" aria-label="Sports writing">
+    <div class="in">
+      <p class="k">Sports writing</p>
+      <p class="h">Malayalam football stories, for fans who watch closely.</p>
+      <p class="p">News, analysis and features on FootballLokam.com and its Telegram channel.</p>
+    </div>
+    <p class="link">FootballLokam.com</p>
+  </section>
+
+  <section class="slide s5" data-t="Community" aria-label="Community">
+    <div class="in">
+      <p class="k">Telegram communities</p>
+      <div class="stack" id="stack"></div>
+      <p class="big fans">1M+</p>
+      <p class="h" style="font-size:1.4rem">members on Telegram.</p>
+      <div class="list" id="list"></div>
+    </div>
+  </section>
+
+  <section class="slide s6" data-t="Career" aria-label="Career">
+    <div class="in">
+      <p class="k">Career</p>
+      <p class="h">From the server room to the stands.</p>
+      <ol class="tl">
+        <li><small>Now · 3+ years</small><b>vivo Brand Advisor</b><span>vivo, at myG</span></li>
+        <li><small>2022 – 23</small><b>Content Writer</b><span>Football Lokam</span></li>
+        <li><small>2018</small><b>System Administrator</b><span>Avosys</span></li>
+      </ol>
+    </div>
+  </section>
+</main>
+<button class="side prev" id="prev" aria-label="Previous">‹</button><button class="side next" id="next" aria-label="Next">›</button>
+</div>
+
+<article class="pf" id="profile">
+  <div class="pf-in">
+    <header class="pn"><h2 aria-label="Siy.ad"><span aria-hidden="true">Siy<br><i>.</i>ad</span></h2><img src="img/siyad.webp" width="320" height="320" alt="Siyad" loading="lazy"></header>
+    <div class="do">
+      <details name="do" open><summary>vivo Brand Advisor<em>3+ yrs</em></summary><div class="bd"><p>I demo the latest vivo phones, explain the camera and features in plain words, and help people find the one that fits them.</p><a href="https://play.google.com/store/apps/details?id=com.siyad.tech">Siyad Tech app →</a></div></details>
+      <details name="do"><summary>Sports writer</summary><div class="bd"><p>Malayalam football news, analysis and features for fans who watch closely.</p><a href="https://footballlokam.com/">FootballLokam.com →</a></div></details>
+      <details name="do"><summary>Video creator</summary><div class="bd"><p>Malayalam reels on phones, gadgets, tech tips and AI hacks: shot, cut and graded for the phone screen.</p><a href="https://www.instagram.com/siy.ad/">Instagram @siy.ad →</a></div></details>
+      <details name="do"><summary>App developer<em>60K+</em></summary><div class="bd"><p>10+ Android apps, downloaded 60K+ times.</p><a href="https://play.google.com/store/apps/dev?id=7518710851889493410">Google Play →</a></div></details>
+      <details name="do"><summary>Communities<em>1M+</em></summary><div class="bd"><p>1M+ members across my Telegram sports communities.</p><a href="#tg">See them all ↓</a></div></details>
+    </div>
+
+    <section><h3 class="bh">10+ apps, downloaded <i>60K+</i> times.</h3><div class="rl" id="pfApps"></div></section>
+
+    <section><h3 class="bh">Reels in Malayalam, on phones and AI.</h3><div class="rl" id="pfReels"></div></section>
+
+    <section id="tg"><h3 class="bh"><i>1M+</i> members on Telegram.</h3>
+      <p class="sub">Official, I&#39;m an admin</p><div class="cms" id="pfAdmin"></div>
+      <p class="sub">Founder of these and many more</p><div class="cms" id="pfOwn"></div>
+    </section>
+
+    <section><h3 class="bh">From the server room to the stands.</h3>
+      <ol class="xp">
+        <li><small>Now, 3+ years</small><b>vivo Brand Advisor (VBA), at myG</b><span>Hands-on product demos, explaining camera and performance in plain words, and matching each person with the right phone.</span></li>
+        <li><small>2022 – 23</small><b>Content Writer, Football Lokam</b><span>News and feature stories, plus social media to grow the readership.</span></li>
+        <li><small>2018</small><b>System Administrator, Avosys</b><span>Kadavanthra, Ernakulam. Troubleshooting, and training new telecalling executives.</span></li>
+      </ol>
+    </section>
+
+    <section id="posts"><h3 class="bh">Blog and videos.</h3><div id="pfPosts"></div></section>
+
+    <section><h3 class="bh">Say hello.</h3>
+      <div class="hi">
+        <a href="https://t.me/siyad">Telegram @siyad <span>→</span></a>
+        <a href="https://www.instagram.com/siy.ad/">Instagram @siy.ad <span>→</span></a>
+        <a href="https://www.youtube.com/@siyadthoughts">YouTube @siyadthoughts <span>→</span></a>
+      </div>
+    </section>
+  </div>
+  <footer class="pf-foot"><span>© 2026 Siyad</span><button id="again">↑ Watch stories</button></footer>
+</article>
+
+<script>
+const PLAY='https://play.google.com/store/apps/details?id=';
+// [icon, package, short name, full name, description, since, downloads, rating]
+const APPS=[
+ ['football-lokam-news','com.footballlokam.news','FL News','Football Lokam – News','Football news in Malayalam.',2023,'100+','4.8'],
+ ['kaashu','','Kaashu','Kaashu – Money Manager','Keep track of your money and spending.',2026,'',''], // no package yet: shows "Coming soon"
+ ['sports-lokam','com.sports.lokam','Sports Lokam','Sports Lokam','Live sports events and scores.',2023,'5K+','4.1'],
+ ['cricket-wallpapers','com.cricket.wallpapers','Cricket 4K','Cricket Wallpapers 4K','4K and HD cricket wallpapers and themes.',2023,'50K+','4.1'],
+ ['sports-tube','com.sportstube.app','Sports Tube','Sports Tube','News, live streams, scores and wallpapers.',2026,'100+',''],
+ ['siyad-tech','com.siyad.tech','Siyad Tech','Siyad Tech','Vivo tech tips, reels, guides and phone specs.',2026,'10+','']];
+// Instagram reels: [id, 'reel' or 'p', title]
+const REELS=[
+ ['DhHP9bISLxO','reel','vivo Kerala VXP Photography Masterclass'],
+ ['DarhpAfS0VK','reel','vivo Creator Connect, Kerala: my journey'],
+ ['DgzJ4pryBaj','reel','3 camera X-Factors on the vivo X500 series'],
+ ['DgsGbrXvj7V','reel','Unboxing a creator kit from vivo'],
+ ['DgHR86iSihN','reel','No laptop needed: a phone as a PC on the TV'],
+ ['DgJlMxjy_Kp','reel','5 apps at once on a phone, like a laptop'],
+ ['DgZNKRgymC-','reel','Will your phone get OriginOS 7?'],
+ ['DgE_SluyvC3','reel','Phone heating up while gaming? 5 settings to fix it'],
+ ['DggxkyusdVp','reel','vivo X500 series, ZEISS cinematics'],
+ ['DgPkP9akp9w','p','vivo X500 vs X500 Pro vs X500 Pro Max']];
+const IG='https://www.instagram.com/siy.ad/';
+// Blog posts and videos: [type 'Blog' or 'Video', title, url, thumbnail (optional; YouTube links get one automatically)]
+const POSTS=[];
+// [handle (empty = shown without a link), avatar, short name, (unused), verified admin, full name]
+const COMMS=[['kbfcmanjappada','tg-manjappada','Manjappada','',1,'Manjappada – Kerala Blasters Fans'],['keralablasters','tg-kerala-blasters','Kerala Blasters FC','',1,'Kerala Blasters FC'],['khelnow','tg-khel-now','Khel Now','',1,'Khel Now'],
+ ['football_lokam','tg-football-lokam','Football Lokam','',0,'Football Lokam'],['FootballStatus','tg-football-status','Football Status','',0,'Football Status'],['efootball_Kerala','tg-efootball-kerala','eFootball Kerala','',0,'eFootball Community Kerala'],['manjappada','tg-yellow-army','YA · Blasters Fans','',0,'YA – Kerala Blasters Fans'],['indiancricketgrp','tg-ipl-fans-kerala','IPL Fans Kerala','',0,'IFK – IPL Fans Kerala'],['','tg-news-lokam','News Lokam','',0,'News Lokam']];
+const VB='<svg class="vb" viewBox="0 0 24 24" role="img" aria-label="Verified"><path fill="#2AABEE" d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.6-1.3 3.2 1.3 3.2-3 1.6-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.6L3.4 12 2.1 8.8l3-1.6.9-3.3 3.4.4z"/><path d="M7.6 12.3l3 3 5.9-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const $=s=>document.querySelector(s);
+const SHOT=location.search.includes('shot');
+const CALM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#icons').innerHTML=APPS.map(a=>`<div><img src="img/${a[0]}.webp" width="70" height="70" alt=""><span>${a[2]}</span></div>`).join('');
+$('#stack').innerHTML=COMMS.slice(0,8).map(c=>`<img src="img/${c[1]}.webp" width="46" height="46" alt="">`).join('');
+const row=c=>`<div><img src="img/${c[1]}.webp" width="32" height="32" alt=""><b>${c[2]}${c[4]?VB:''}</b></div>`;
+$('#list').innerHTML=`<p class="grp">Admin · official</p>${COMMS.filter(c=>c[4]).map(row).join('')}<p class="grp">Founder · these and many more</p><section class="two">${COMMS.filter(c=>!c[4]).map(row).join('')}</section>`;
+
+// reels
+$('#reelFan').innerHTML=REELS.slice(0,3).map(r=>`<span><img src="img/ig-${r[0]}.webp" width="270" height="480" alt="${r[2]}"></span>`).join('');
+$('#pfReels').innerHTML=REELS.map(r=>`<a class="reel" href="${IG}${r[1]}/${r[0]}/"><span class="th"><img src="img/ig-${r[0]}.webp" width="270" height="480" alt="" loading="lazy"><i>${r[1]==='reel'?'▶':'▦'}</i></span><b>${r[2]}</b></a>`).join('');
+// full profile page
+$('#pfApps').innerHTML=APPS.map(a=>`<${a[1]?`a href="${PLAY}${a[1]}"`:'div'} class="app"><img src="img/${a[0]}.webp" width="84" height="84" alt="" loading="lazy"><b>${a[2]}</b><small>${a[1]?a[6]+' installs':'Coming soon'}</small></${a[1]?'a':'div'}>`).join('');
+const cm=c=>`<${c[0]?`a href="https://t.me/${c[0]}"`:'div'} class="cm"><img src="img/${c[1]}.webp" width="42" height="42" alt="" loading="lazy"><b>${c[2]}${c[4]?VB:''}</b></${c[0]?'a':'div'}>`;
+$('#pfAdmin').innerHTML=COMMS.filter(c=>c[4]).map(cm).join('');
+$('#pfOwn').innerHTML=COMMS.filter(c=>!c[4]).map(cm).join('');
+const yt=u=>{const m=u.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);return m?`https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`:''};
+const LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+if(POSTS.length)$('#pfPosts').innerHTML=POSTS.map(p=>{const t=p[3]||yt(p[2]);return `<a class="post" href="${p[2]}"><span class="th">${t?`<img src="${t}" alt="" loading="lazy">`:''}${p[0]==='Video'?'<i>▶</i>':''}</span><span class="tx"><small>${p[0]}</small><b>${p[1]}</b></span></a>`}).join('');
+else if(LOCAL)$('#pfPosts').innerHTML=['Blog post','Video'].map(t=>`<div class="post"><span class="th">Your ${t.toLowerCase()} link goes here</span><span class="tx"><small>${t}</small><b>Preview only · send me the link</b></span></div>`).join('');
+else $('#posts').remove();
+
+const stage=$('#stage'),slides=[...document.querySelectorAll('.slide')];
+$('#bars').innerHTML=slides.map(s=>`<button aria-label="${s.dataset.t}"><i></i></button>`).join('')+'<button aria-label="Full profile"><i></i></button>';
+const bars=[...$('#bars').children];let cur=-1,paused=SHOT||CALM;
+function show(i){
+  if(i<0)i=0;
+  if(i>=slides.length){ // the last bar is the full profile page
+    if(SHOT)return;setPaused(true);bars.forEach(b=>{b.classList.remove('run');b.classList.add('done');});toProfile();return;}
+  slides.forEach((s,j)=>{s.classList.toggle('on',j===i);s.setAttribute('aria-hidden',j!==i);s.inert=j!==i;});
+  bars.forEach((b,j)=>{b.classList.remove('run');b.classList.toggle('done',j<i);b.setAttribute('aria-current',j===i?'step':'false');});
+  void bars[i].offsetWidth;if(!SHOT)bars[i].classList.add('run');
+  $('#ttl').textContent='· '+slides[i].dataset.t;cur=i;
+  stage.style.setProperty('--dur',(slides[i].dataset.dur||6)+'s');
+}
+bars.forEach((b,j)=>{b.addEventListener('animationend',()=>{if(b.classList.contains('run'))show(cur+1);});b.addEventListener('click',()=>show(j));});
+function setPaused(p){paused=p;if(typeof sync==='function')sync();else stage.classList.toggle('paused',p);
+  $('#ppi').innerHTML=p?'<path d="M4 2.5v11l9-5.5z"/>':'<rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/>';
+  $('#pp').setAttribute('aria-label',p?'Play':'Pause');}
+let hold=null,held=false,x0=0;
+function down(e){held=false;x0=e.clientX;hold=setTimeout(()=>{held=true;stage.classList.add('paused');},220);}
+function up(e,dir){clearTimeout(hold);
+  if(held){sync();return;}
+  const dx=e.clientX-x0;if(Math.abs(dx)>40)dir=dx<0?1:-1;
+  show(cur+dir);}
+for(const [el,dir] of [[$('#tl'),-1],[$('#tr'),1]]){el.addEventListener('pointerdown',down);el.addEventListener('pointerup',e=>up(e,dir));el.addEventListener('pointercancel',()=>{clearTimeout(hold);if(held&&!paused)sync();});}
+$('#pp').addEventListener('click',()=>setPaused(!paused));
+$('#prev').addEventListener('click',()=>show(cur-1));$('#next').addEventListener('click',()=>show(cur+1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);else if(e.key==='ArrowLeft')show(cur-1);else if(e.key===' '&&e.target===document.body){e.preventDefault();setPaused(!paused);}});
+// pause while the stories are off screen or the tab is hidden
+let offscreen=false;
+function sync(){stage.classList.toggle('paused',paused||offscreen||document.hidden);}
+document.addEventListener('visibilitychange',sync);
+new IntersectionObserver(e=>{offscreen=e[0].intersectionRatio<.5;sync();},{threshold:[0,.5,1]}).observe(stage);
+// the profile page stays hidden (and the page can't scroll) until the stories end
+const root=document.documentElement;
+function toProfile(){root.classList.remove('locked');const p=$('#profile');void p.offsetTop;p.scrollIntoView({behavior:CALM?'auto':'smooth'});}
+$('#again').addEventListener('click',()=>{window.scrollTo({top:0,behavior:CALM?'auto':'smooth'});
+  const wait=()=>{if(window.scrollY>2)return setTimeout(wait,50);root.classList.add('locked');setPaused(false);show(0);};wait();});
+setPaused(paused);
+// intro: the role types itself, one after another
+{
+  const ROLES=['vivo Brand Advisor','sports writer','video creator','app developer'],el=$('#typed');
+  let r=0,c=ROLES[0].length,del=false;
+  const tick=()=>{
+    if(!slides[0].classList.contains('on')||stage.classList.contains('paused'))return setTimeout(tick,300);
+    if(del){c--;if(c<=0){del=false;r=(r+1)%ROLES.length;}}
+    else{c++;if(c>=ROLES[r].length){del=true;el.textContent=ROLES[r];return setTimeout(tick,1300);}}
+    el.textContent=ROLES[r].slice(0,c);setTimeout(tick,del?28:60);
+  };
+  if(!SHOT&&!CALM)setTimeout(tick,1900);
+}
+const m=location.hash.match(/s=(\d)/);show(m?+m[1]-1:0);
+if(location.hash==='#profile'){setPaused(true);root.classList.remove('locked');$('#profile').scrollIntoView();}
+</script>
+</body>
+</html>
