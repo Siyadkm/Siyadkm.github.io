@@ -210,6 +210,8 @@ img{display:block;-webkit-user-drag:none}
 .hi a:first-child{background:#ff6a3d;color:#1c0a03}
 .pf-foot{margin:52px auto 0;max-width:760px;padding:22px 20px calc(env(safe-area-inset-bottom) + 26px);display:flex;justify-content:space-between;align-items:center;font-size:.92rem;color:#a9adb5}
 .pf-foot button{color:#fff;font-weight:700;min-height:44px}
+.pf-note{max-width:760px;margin:44px auto 0;padding:0 20px;font-size:.85rem;line-height:1.45;color:#a9adb5}
+.pf-note+.pf-foot{margin-top:8px}
 /* ---------- graphite theme: Career slide (overrides the light colours above) ---------- */
 .s6{color:#fff;background:
   radial-gradient(90% 38% at 85% 0%,rgba(255,255,255,.16),transparent 70%),
@@ -351,6 +353,7 @@ img{display:block;-webkit-user-drag:none}
       </div>
     </section>
   </div>
+  <p class="pf-note">This site counts visits and stores the IP address, approximate location and phone model of each visit.</p>
   <footer class="pf-foot"><span>© 2026 Siyad</span><button id="again">↑ Watch stories</button></footer>
 </article>
 
@@ -457,6 +460,26 @@ setPaused(paused);
 }
 const m=location.hash.match(/s=(\d)/);show(m?+m[1]-1:0);
 if(location.hash==='#profile'){setPaused(true);root.classList.remove('locked');$('#profile').scrollIntoView();}
+</script>
+<script>
+// visit counter: sends one note per visit to the owner's stats page
+{
+  const HIT='https://siyad-views.siyadkm.workers.dev/hit',S=k=>{try{return localStorage.getItem(k)}catch{return null}},W=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+  if(location.hash==='#nocount')W('nocount','1');
+  if(location.hostname==='siyadkm.github.io'&&!S('nocount')){
+    const id=()=>Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);
+    let v=S('vid');if(!v)W('vid',v=id());
+    const b={i:id(),v,s:1,d:0,m:'',r:''},t0=Date.now();
+    try{const h=document.referrer&&new URL(document.referrer).hostname;if(h&&h!==location.hostname)b.r=h;}catch{}
+    let sent=0;
+    const send=()=>{b.s=Math.max(b.s,document.documentElement.classList.contains('locked')?cur+1:8);b.d=Math.round((Date.now()-t0)/1000);sent=b.s;
+      const x=JSON.stringify(b);if(!(navigator.sendBeacon&&navigator.sendBeacon(HIT,x)))fetch(HIT,{method:'POST',body:x,keepalive:true,mode:'no-cors'}).catch(()=>{});};
+    const u=navigator.userAgentData;
+    Promise.resolve(u&&u.getHighEntropyValues?u.getHighEntropyValues(['model']):{}).then(h=>{b.m=h.model||''},()=>{}).then(send);
+    setInterval(()=>{if(!document.hidden&&(document.documentElement.classList.contains('locked')?cur+1:8)>sent)send();},4000);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)send();});
+  }
+}
 </script>
 </body>
 </html>
