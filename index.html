@@ -211,7 +211,8 @@ img{display:block;-webkit-user-drag:none}
 .pf-foot{margin:52px auto 0;max-width:760px;padding:22px 20px calc(env(safe-area-inset-bottom) + 26px);display:flex;justify-content:space-between;align-items:center;font-size:.92rem;color:#a9adb5}
 .pf-foot button{color:#fff;font-weight:700;min-height:44px}
 .pf-note{max-width:760px;margin:44px auto 0;padding:0 20px;font-size:.85rem;line-height:1.45;color:#a9adb5}
-.pf-note+.pf-foot{margin-top:8px}
+.pf-note:not([hidden])+.pf-foot{margin-top:8px}
+.pf-foot #pv{color:inherit;font-weight:400}
 /* ---------- graphite theme: Career slide (overrides the light colours above) ---------- */
 .s6{color:#fff;background:
   radial-gradient(90% 38% at 85% 0%,rgba(255,255,255,.16),transparent 70%),
@@ -353,8 +354,8 @@ img{display:block;-webkit-user-drag:none}
       </div>
     </section>
   </div>
-  <p class="pf-note">This site counts visits and stores the IP address, approximate location and phone model of each visit.</p>
-  <footer class="pf-foot"><span>© 2026 Siyad</span><button id="again">↑ Watch stories</button></footer>
+  <p class="pf-note" id="pvt" hidden>This site counts visits and stores the IP address, approximate location and phone model of each visit.</p>
+  <footer class="pf-foot"><span>© 2026 Siyad · <button id="pv" aria-expanded="false" aria-controls="pvt">Privacy</button></span><button id="again">↑ Watch stories</button></footer>
 </article>
 
 <script>
@@ -443,6 +444,7 @@ new IntersectionObserver(e=>{offscreen=e[0].intersectionRatio<.5;sync();},{thres
 // the profile page stays hidden (and the page can't scroll) until the stories end
 const root=document.documentElement;
 function toProfile(){root.classList.remove('locked');const p=$('#profile');void p.offsetTop;p.scrollIntoView({behavior:CALM?'auto':'smooth'});}
+$('#pv').addEventListener('click',()=>{const t=$('#pvt');t.hidden=!t.hidden;$('#pv').setAttribute('aria-expanded',!t.hidden);});
 $('#again').addEventListener('click',()=>{window.scrollTo({top:0,behavior:CALM?'auto':'smooth'});
   const wait=()=>{if(window.scrollY>2)return setTimeout(wait,50);root.classList.add('locked');setPaused(false);show(0);};wait();});
 setPaused(paused);
