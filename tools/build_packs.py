@@ -118,11 +118,17 @@ def main():
             else: shutil.move(str(p), loose / p.name)
         if any(loose.iterdir()):
             msg = os.environ.get('MSG', '').split('\n')[0].strip()
-            jobs.append((msg if msg and not re.match(r'(add files|upload|create|merge)', msg, re.I) else 'New stickers ' + __import__('time').strftime('%d %b'), loose, None))
+            jobs.append((msg if msg and not re.match(r'(add files via upload|merge (branch|pull) )', msg, re.I) else 'New stickers ' + __import__('time').strftime('%d %b'), loose, None))
         for title, src, orig in jobs:
             try: build(title, src, tmp)
             except Exception as e: log.append(f'- ❌ **{title}**: {e}')
             if orig: shutil.rmtree(orig) if orig.is_dir() else orig.unlink(missing_ok=True)
+    gone = OUT / 'remove.txt'  # pack names, one a line: these packs are deleted
+    if gone.exists():
+        names = {clean(x) for x in gone.read_text('utf8').splitlines() if x.strip()}
+        for p in list(OUT.glob('*/pack.json')):
+            if json.loads(p.read_text('utf8'))['name'] in names: shutil.rmtree(p.parent); log.append('- 🗑️ removed a pack')
+        gone.write_text('', 'utf8')
     packs = [json.loads(p.read_text('utf8')) for p in OUT.glob('*/pack.json')]; packs.sort(key=lambda p: -p.get('at', 0))
     top = OUT / 'order.txt'  # optional: pack names, one a line, shown first
     if top.exists():

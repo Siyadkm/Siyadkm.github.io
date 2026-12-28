@@ -2,7 +2,7 @@ name: Build sticker packs
 on:
   push:
     branches: [main]
-    paths: ['sticker-upload/**', 'stickers/order.txt', 'tools/build_packs.py']
+    paths: ['sticker-upload/**', 'stickers/order.txt', 'stickers/remove.txt', 'tools/build_packs.py']
   workflow_dispatch:
 permissions:
   contents: write
