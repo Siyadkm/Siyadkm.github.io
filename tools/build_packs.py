@@ -7,7 +7,7 @@ same file name is attached to the picture, otherwise a video keeps its own sound
 import hashlib, io, json, os, re, shutil, subprocess, sys, tempfile, zipfile
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 UP, OUT = ROOT / 'sticker-upload', ROOT / 'stickers'
@@ -44,12 +44,20 @@ def wiggle(im):
     """Still picture inside a moving pack: WhatsApp wants every sticker in it to move."""
     return [im.rotate(a, Image.BICUBIC) for a in (0, 2.5, 4, 2.5, 0, -2.5, -4, -2.5)], [90] * 8
 
+FONT = ImageFont.truetype(str(Path(__file__).with_name('font.ttf')), 38)
+
+def stamp(im):
+    im = im.copy(); box = im.getbbox() or (0, 0, N, N)
+    y = box[3] - 20 if box[3] - box[1] > 100 and opaque(im.crop((N // 2 - 60, box[3] - 40, N // 2 + 60, box[3] - 8))) else N - 14
+    ImageDraw.Draw(im).text((N // 2, y), 'Sticker Lokam', font=FONT, anchor='ms', fill='#fff', stroke_width=4, stroke_fill='#18212b'); return im
+
 def webp(fr, ms, moving):
     limit = (490 if moving else 98) * 1024
     for step, soft in ((1, 1), (1, .7), (2, .7), (2, .5), (3, .5), (4, .4)):
         f = fr[::step]; d = [sum(ms[i:i + step]) for i in range(0, len(ms), step)]
         if len(f) < 2 and moving: break
         if soft < 1: f = [x.resize((int(N * soft),) * 2, Image.LANCZOS).resize((N, N), Image.BICUBIC) for x in f]
+        f = [stamp(x) for x in f]
         for q in (85, 70, 50, 32, 18):
             b = io.BytesIO()
             if moving: f[0].save(b, 'WEBP', save_all=True, append_images=f[1:], duration=d, loop=0, quality=q, method=4)
