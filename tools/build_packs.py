@@ -82,6 +82,7 @@ def build(title, src, tmp):
     files = sorted(p for p in src.rglob('*') if p.is_file() and not p.name.startswith('.') and '__MACOSX' not in p.parts)
     art = [p for p in files if p.suffix.lower() in VIDEO | STILL]; snd = {p.stem: p for p in files if p.suffix.lower() in SOUND}
     emo = next((json.loads(p.read_text('utf8')) for p in files if p.name == 'emoji.json'), {})
+    cat = next((p.read_text('utf8').strip()[:20] for p in files if p.name == 'category.txt'), '')
     if not 3 <= len(art) <= 30: raise ValueError(f'{len(art)} stickers found; a pack needs 3 to 30')
     got = []
     for p in art:
@@ -104,7 +105,7 @@ def build(title, src, tmp):
     b = io.BytesIO(); c.save(b, 'PNG', optimize=True); tray = put(0, b.getvalue(), 'png')
     v = hashlib.sha1(json.dumps([S, tray, by]).encode()).hexdigest()[:8]
     old = OUT / pid / 'pack.json'; at = json.loads(old.read_text('utf8')).get('at') if old.exists() else None
-    (new / 'pack.json').write_text(json.dumps({'id': pid, 'name': name, 'by': by, 'v': v, 'animated': moving, 'tray': tray, 'at': at or int(__import__('time').time() * 1000), 's': S}, ensure_ascii=False, separators=(',', ':')), 'utf8')
+    (new / 'pack.json').write_text(json.dumps({'id': pid, 'name': name, 'by': by, 'cat': cat, 'v': v, 'animated': moving, 'tray': tray, 'at': at or int(__import__('time').time() * 1000), 's': S}, ensure_ascii=False, separators=(',', ':')), 'utf8')
     shutil.rmtree(OUT / pid, ignore_errors=True); shutil.move(str(new), OUT / pid)
     log.append(f'- ✅ **{name}**: {len(S)} stickers, {sum(1 for s in S if "a" in s)} with sound')
 
